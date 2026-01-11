@@ -1,0 +1,1831 @@
+﻿Log file open, 01/11/26 14:14:19
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: MyProject
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 47 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.168222
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +1:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin XGEController
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin PropertyAccessNode
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin RiderSourceCodeAccess
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin LuminPlatformFeatures
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin PixWinPlugin
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin TextureFormatOodle
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin SteamVR
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogLuminAPIImpl: Warning: MLSDK not found.  This likely means the MLSDK environment variable is not set.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogOculusPluginWrapper: OculusPlugin initialized successfully
+LogHMD: Failed initializing OVRPlugin 1.59.0
+LogInit: Build: ++UE4+Release-4.27-CL-18319896
+LogInit: Engine Version: 4.27.2-18319896+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-17155196+++UE4+Release-4.27
+LogInit: Net CL: 17155196
+LogInit: OS: Windows 10 (Release 2009) (), CPU: AMD Ryzen 7 7700 8-Core Processor              , GPU: NVIDIA GeForce RTX 5060 Ti
+LogInit: Compiled (64-bit): Nov 30 2021 07:12:08
+LogInit: Compiled with Visual C++: 19.24.28315.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line:  -AUTH_LOGIN=unused -AUTH_PASSWORD=049eaa71a236475fbfacc47829504f60 -AUTH_TYPE=exchangecode -epicapp=UE_4.27 -epicenv=Prod -EpicPortal -epicusername="PECHENIK LOVERS" -epicuserid=d410384f8b824b0998568960a17c3009 -epiclocale=ru -epicsandboxid=ue
+LogInit: Base Directory: D:/Epic Games/Unreal Engine/UE_4.27/Engine/Binaries/Win64/
+LogInit: Allocator: TBB
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 29
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 14
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 47
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 1
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2026.01.11-13.14.19:706][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2026.01.11-13.14.19:706][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2026.01.11-13.14.19:706][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.01.11-13.14.19:711][  0]LogInit: Selected Device Profile: [Windows]
+[2026.01.11-13.14.19:711][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2026.01.11-13.14.19:711][  0]LogHAL: Display: Platform has ~ 64 GB [67756871680 / 68719476736 / 64], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.01.11-13.14.19:711][  0]LogInit: Going up to parent DeviceProfile []
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.01.11-13.14.19:711][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2026.01.11-13.14.19:713][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2026.01.11-13.14.19:713][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Config/Windows/Editor.ini]
+[2026.01.11-13.14.19:713][  0]LogInit: Computer: PIWO
+[2026.01.11-13.14.19:713][  0]LogInit: User: Bitte
+[2026.01.11-13.14.19:713][  0]LogInit: CPU Page size=4096, Cores=8
+[2026.01.11-13.14.19:713][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.01.11-13.14.19:713][  0]LogMemory: Memory total: Physical=63.1GB (64GB approx)
+[2026.01.11-13.14.19:713][  0]LogMemory: Platform Memory Stats for Windows
+[2026.01.11-13.14.19:713][  0]LogMemory: Process Physical Memory: 151.66 MB used, 151.66 MB peak
+[2026.01.11-13.14.19:713][  0]LogMemory: Process Virtual Memory: 143.49 MB used, 143.49 MB peak
+[2026.01.11-13.14.19:713][  0]LogMemory: Physical Memory: 16217.30 MB used,  48400.69 MB free, 64617.99 MB total
+[2026.01.11-13.14.19:713][  0]LogMemory: Virtual Memory: 134161776.00 MB used,  55953.66 MB free, 134217728.00 MB total
+[2026.01.11-13.14.19:719][  0]LogWindows: WindowsPlatformFeatures enabled
+[2026.01.11-13.14.19:748][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2026.01.11-13.14.19:748][  0]LogInit: Using OS detected language (ru-RU).
+[2026.01.11-13.14.19:748][  0]LogInit: Using OS detected locale (ru-RU).
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationManager: No specific localization for 'ru-RU' exists, so the 'ru' localization will be used.
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Editor/ru/Editor.locres' could not be opened for reading!
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/EditorTutorials/ru/EditorTutorials.locres' could not be opened for reading!
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Keywords/ru/Keywords.locres' could not be opened for reading!
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Category/ru/Category.locres' could not be opened for reading!
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/ToolTips/ru/ToolTips.locres' could not be opened for reading!
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/PropertyNames/ru/PropertyNames.locres' could not be opened for reading!
+[2026.01.11-13.14.19:749][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Engine/ru/Engine.locres' could not be opened for reading!
+[2026.01.11-13.14.19:750][  0]LogInit: Setting process to per monitor DPI aware
+[2026.01.11-13.14.19:758][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2026.01.11-13.14.19:769][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.01.11-13.14.19:769][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.01.11-13.14.19:834][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2026.01.11-13.14.19:843][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.01.11-13.14.19:843][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2026.01.11-13.14.19:843][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2026.01.11-13.14.19:843][  0]LogD3D11RHI: D3D11 adapters:
+[2026.01.11-13.14.19:973][  0]LogD3D11RHI:    0. 'NVIDIA GeForce RTX 5060 Ti' (Feature Level 11_0)
+[2026.01.11-13.14.19:973][  0]LogD3D11RHI:       16050/0/32308 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x10de
+[2026.01.11-13.14.20:025][  0]LogD3D11RHI:    1. 'AMD Radeon(TM) Graphics' (Feature Level 11_0)
+[2026.01.11-13.14.20:025][  0]LogD3D11RHI:       485/0/32308 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1002
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:    2. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:       0/0/32308 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     Description : NVIDIA GeForce RTX 5060 Ti
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     VendorId    : 10de
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     DeviceId    : 2d04
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     SubSysId    : f3281569
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     Revision    : 00a1
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     DedicatedVideoMemory : 16829644800 bytes
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     SharedSystemMemory : 33878435840 bytes
+[2026.01.11-13.14.20:027][  0]LogD3D11RHI:     AdapterLuid : 0 64744
+[2026.01.11-13.14.20:034][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2026.01.11-13.14.20:034][  0]LogD3D11RHI:     GPU DeviceId: 0x2d04 (for the marketing name, search the web for "GPU Device Id")
+[2026.01.11-13.14.20:034][  0]LogWindows: EnumDisplayDevices:
+[2026.01.11-13.14.20:034][  0]LogWindows:    0. 'NVIDIA GeForce RTX 5060 Ti' (P:1 D:1)
+[2026.01.11-13.14.20:034][  0]LogWindows:    1. 'NVIDIA GeForce RTX 5060 Ti' (P:0 D:0)
+[2026.01.11-13.14.20:034][  0]LogWindows:    2. 'NVIDIA GeForce RTX 5060 Ti' (P:0 D:0)
+[2026.01.11-13.14.20:035][  0]LogWindows:    3. 'NVIDIA GeForce RTX 5060 Ti' (P:0 D:0)
+[2026.01.11-13.14.20:035][  0]LogWindows:    4. 'AMD Radeon(TM) Graphics' (P:0 D:0)
+[2026.01.11-13.14.20:035][  0]LogWindows:    5. 'AMD Radeon(TM) Graphics' (P:0 D:0)
+[2026.01.11-13.14.20:035][  0]LogWindows:    6. 'AMD Radeon(TM) Graphics' (P:0 D:0)
+[2026.01.11-13.14.20:035][  0]LogWindows:    7. 'AMD Radeon(TM) Graphics' (P:0 D:0)
+[2026.01.11-13.14.20:035][  0]LogWindows:    8. 'AMD Radeon(TM) Graphics' (P:0 D:0)
+[2026.01.11-13.14.20:035][  0]LogWindows: DebugString: PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter FoundDriverCount:4 
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     Adapter Name: NVIDIA GeForce RTX 5060 Ti
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:   Driver Version: 591.74 (internal:32.0.15.9174, unified:591.74)
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:      Driver Date: 12-30-2025
+[2026.01.11-13.14.20:035][  0]LogRHI: Texture pool is 11235 MB (70% of 16050 MB)
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI: Creating D3DDevice using adapter:
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     Description : NVIDIA GeForce RTX 5060 Ti
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     VendorId    : 10de
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     DeviceId    : 2d04
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     SubSysId    : f3281569
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     Revision    : 00a1
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     DedicatedVideoMemory : 16829644800 bytes
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     SharedSystemMemory : 33878435840 bytes
+[2026.01.11-13.14.20:035][  0]LogD3D11RHI:     AdapterLuid : 0 64744
+[2026.01.11-13.14.20:129][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2026.01.11-13.14.20:130][  0]LogD3D11RHI: Async texture creation enabled
+[2026.01.11-13.14.20:130][  0]LogD3D11RHI: Array index from any shader is supported
+[2026.01.11-13.14.20:133][  0]LogD3D11RHI: HDR output is supported on display 0 (NvId: 0x80061082).
+[2026.01.11-13.14.20:149][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 2)
+[2026.01.11-13.14.20:168][  0]LogRHI: GeForceNow SDK initialized: 1
+[2026.01.11-13.14.20:343][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2026.01.11-13.14.20:357][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2026.01.11-13.14.20:370][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2026.01.11-13.14.20:370][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2026.01.11-13.14.20:376][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2026.01.11-13.14.20:379][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2026.01.11-13.14.20:383][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2026.01.11-13.14.20:386][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2026.01.11-13.14.20:391][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2026.01.11-13.14.20:396][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2026.01.11-13.14.20:399][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2026.01.11-13.14.20:410][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2026.01.11-13.14.20:410][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2026.01.11-13.14.20:416][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacNoEditor'
+[2026.01.11-13.14.20:419][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+[2026.01.11-13.14.20:422][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+[2026.01.11-13.14.20:424][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+[2026.01.11-13.14.20:430][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2026.01.11-13.14.20:430][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2026.01.11-13.14.20:437][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2026.01.11-13.14.20:440][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2026.01.11-13.14.20:444][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2026.01.11-13.14.20:447][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2026.01.11-13.14.20:447][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2026.01.11-13.14.20:452][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2026.01.11-13.14.20:474][  0]LogTextureFormatOodle: Display: Oodle Texture 2.9.0 init RDO Off
+[2026.01.11-13.14.20:497][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2026.01.11-13.14.20:497][  0]LogShaderCompilers: Guid format shader working directory is 9 characters bigger than the processId version (../../../../Unreal Projects/MyProject/Intermediate/Shaders/WorkingDirectory/4356/).
+[2026.01.11-13.14.20:497][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/Bitte/AppData/Local/Temp/UnrealShaderWorkingDir/C5F3B6CB47EF3559A4083CA75E93ADDE/'.
+[2026.01.11-13.14.20:497][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2026.01.11-13.14.20:497][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2026.01.11-13.14.20:497][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2026.01.11-13.14.20:912][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2026.01.11-13.14.20:944][  0]LogDerivedDataCache: Loaded boot cache 0.03s 96MB C:/Users/Bitte/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2026.01.11-13.14.20:944][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/Bitte/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc
+[2026.01.11-13.14.20:944][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../Unreal Projects/MyProject/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2026.01.11-13.14.20:944][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2026.01.11-13.14.20:944][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../Unreal Projects/MyProject/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.01.11-13.14.20:944][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2026.01.11-13.14.20:957][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2026.01.11-13.14.20:957][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2026.01.11-13.14.20:957][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2026.01.11-13.14.20:961][  0]LogDerivedDataCache: Speed tests for C:/Users/Bitte/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.00 seconds
+[2026.01.11-13.14.20:961][  0]LogDerivedDataCache: Display: Performance to C:/Users/Bitte/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=0.01ms. RandomReadSpeed=2043.27MBs, RandomWriteSpeed=299.90MBs. Assigned SpeedClass 'Local'
+[2026.01.11-13.14.20:961][  0]LogDerivedDataCache: Using Local data cache path C:/Users/Bitte/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2026.01.11-13.14.20:961][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2026.01.11-13.14.20:961][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2026.01.11-13.14.20:988][  0]LogSlate: Using FreeType 2.10.0
+[2026.01.11-13.14.20:988][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.01.11-13.14.21:004][  0]LogAssetRegistry: FAssetRegistry took 0.0019 seconds to start up
+[2026.01.11-13.14.21:140][  0]LogInit: Selected Device Profile: [Windows]
+[2026.01.11-13.14.21:140][  0]LogInit: Active device profile: [000001A5D3EC7100][000001A5D279D600 49] Windows
+[2026.01.11-13.14.21:140][  0]LogInit: Profiles: [000001A5D3EC7100][000001A5D279D600 49] Windows, [000001A5D3E85100][000001A5CD7EF780 49] WindowsNoEditor, [000001A5D3EC5100][000001A5CD7F3900 49] WindowsServer, [000001A5D3E86900][000001A5CD7F7A80 49] WindowsClient, [000001A5D3EC6800][000001A5CD7FBC00 49] IOS, [000001A5D3E85A00][000001A5CD7FE200 49] iPadAir, [000001A5D3EC5900][000001A5CD7EA340 49] iPadAir2, [000001A5D5243800][000001A5C5204580 49] IPadPro, [000001A5D5243900][000001A5CD8025C0 49] iPadAir3, [000001A5D3EC6200][000001A5C5208700 49] iPadAir4, [000001A5D5241600][000001A5C5210880 49] iPadMini2, [000001A5D3EC7700][000001A5C5214A00 49] iPadMini3, [000001A5D5242300][000001A5D4CC2B80 49] iPadMini4, [000001A5D3EC5400][000001A5D4CD8D00 49] iPadMini5, [000001A5D3E7F100][000001A5D4D40FC0 49] iPhone6, [000001A5D3E7F200][000001A5D4CDD000 49] iPodTouch6, [000001A5D5240600][000001A5D4D492C0 49] iPhone7, [000001A5D5240500][000001A5D4D45300 49] iPodTouch7, [000001A5D3E7D500][000001A5D4D4D480 49] iPhone5S, [000001A5D5241F00][000001A5D4D69600 49] iPhone6Plus, [000001A5D3E7E400][000001A5D4D87780 49] iPhone6S, [000001A5D5241400][000001A5D4D8B900 49] iPhone6SPlus, [000001A5D3E7F700][000001A5D4D8FA80 49] iPhone7Plus, [000001A5D5241800][000001A5D4D93C00 49] iPhoneSE, [000001A5D3E7CE00][000001A5D4D9E200 49] iPhone8, [000001A5D5241000][000001A5D4DA2380 49] iPhone8Plus, [000001A5D3E7E100][000001A5D4DA6500 49] iPhoneX, [000001A5D5242900][000001A5C520C640 49] iPhoneXS, [000001A5D3E7F800][000001A5D4DEA780 49] iPhoneXSMax, [000001A5D5240200][000001A5D4DEE8C0 49] iPhoneXR, [000001A5D3E7F500][000001A5D4E32A40 49] iPhone11, [000001A5D5241900][000001A5D4E36BC0 49] iPhone11Pro, [000001A5D3E7CD00][000001A5D4E3AD40 49] iPhone11ProMax, [000001A5D5243500][000001A5D4E3EEC0 49] iPhoneSE2, [000001A5D3E7E200][000001A5D4E43040 49] iPhone12Mini, [000001A5D5241E00][000001A5D4E471C0 49] iPhone12, [000001A5D3E7C100][000001A5D4E4B340 49] iPhone12Pro, [000001A5D5243200][000001A5D4E534C0 49] iPhone12ProMax, [000001A5D3E7F900][000001A5D4E57640 49] iPadPro105, [000001A5D5241D00][000001A5D4E5B7C0 49] iPadPro129, [000001A5D3E7C700][000001A5D4E5F940 49] iPadPro97, [000001A5D5241300][000001A5D4E63AC0 49] iPadPro2_129, [000001A5D3E7ED00][000001A5D4E6A0C0 49] iPad5, [000001A5D5240400][000001A5D5F6A240 49] iPad6, [000001A5D3E7C500][000001A5D5F6E3C0 49] iPad7, [000001A5D5242C00][000001A5D5F72540 49] iPad8, [000001A5D3E7E600][000001A5D60126C0 49] iPadPro11, [000001A5D5241700][000001A5D4E2E800 49] iPadPro2_11, [000001A5D3E7C300][000001A5D6022940 49] iPadPro3_129, [000001A5D5240D00][000001A5D6094A80 49] iPadPro4_129, [000001A5D3E7D600][000001A5D60AABC0 49] AppleTV, [000001A5D5243D00][000001A5D60B2D40 49] AppleTV4K, [000001A5D3E7FB00][000001A5D611CEC0 49] TVOS, [000001A5D5240B00][000001A5D6161040 49] Mac, [000001A5D3E7D700][000001A5D61651C0 49] MacClient, [000001A5D5242500][000001A5D61EF340 49] MacNoEditor, [000001A5D3E87500][000001A5D61F34C0 49] MacServer, [000001A5D3F18B00][000001A5D6217640 49] Linux, [000001A5D3E84B00][000001A5D623B7C0 49] LinuxAArch64, [000001A5D3F19900][000001A5D627B940 49] LinuxNoEditor, [000001A5D3E85C00][000001A5D62EFAC0 49] LinuxAArch64NoEditor, [000001A5D3F19100][000001A5D62F20C0 49] LinuxClient, [000001A5D3E84C00][000001A5D62F6240 49] LinuxAArch64Client, [000001A5D3F19500][000001A5D63063C0 49] LinuxServer, [000001A5D3E84E00][000001A5D630A540 49] LinuxAArch64Server, [000001A5D3F19000][000001A5D630E6C0 49] Android, [000001A5D3E86000][000001A5D6312840 49] Android_Low, [000001A5D3F18500][000001A5D60AE980 49] Android_Mid, [000001A5D3E87A00][000001A5D6316AC0 49] Android_High, [000001A5D3F19800][000001A5D631AC00 49] Android_Default, [000001A5D3E86F00][000001A5D6372D40 49] Android_Adreno4xx, [000001A5D3F19200][000001A5D4DF2EC0 49] Android_Adreno5xx_Low, [000001A5D3E84400][000001A5D4DF7040 49] Android_Adreno5xx, [000001A5D3F18C00][000001A5D4DFB1C0 49] Android_Adreno6xx, [000001A5D3E87F00][000001A5D4DFF340 49] Android_Adreno6xx_Vulkan, [000001A5D3F19F00][000001A5D4E034C0 49] Android_Mali_T6xx, [000001A5D5240C00][000001A5D4E07640 49] Android_Mali_T7xx, [000001A5D3E7FD00][000001A5D4E0B7C0 49] Android_Mali_T8xx, [000001A5D5241100][000001A5D4E0F940 49] Android_Mali_G71, [000001A5D3E7CA00][000001A5D4E19AC0 49] Android_Mali_G72, [000001A5D5243700][000001A5D4E1C0C0 49] Android_Mali_G72_Vulkan, [000001A5D3E7FA00][000001A5D4E20240 49] Android_Mali_G76, [000001A5D5241C00][000001A5D4E243C0 49] Android_Mali_G76_Vulkan, [000001A5D3E7F400][000001A5D4E28540 49] Android_Mali_G77, [000001A5D5243400][000001A5CF14C6C0 49] Android_Mali_G77_Vulkan, [000001A5D3E7FE00][000001A5CF150840 49] Android_Mali_G78, [000001A5D5243A00][000001A5CF20C9C0 49] Android_Mali_G78_Vulkan, [000001A5D3E7C600][000001A5CF210B40 49] Android_Mali_G710, [000001A5D5243600][000001A5D6408C80 49] Android_Mali_G710_Vulkan, [000001A5D3F1A000][000001A5D6452DC0 49] Android_Vulkan_SM5, [000001A5D5240F00][000001A5D6482F00 49] Android_PowerVR_G6xxx, [000001A5D3F18A00][000001A5D6507080 49] Android_PowerVR_GT7xxx, [000001A5D5243C00][000001A5D6511200 49] Android_PowerVR_GE8xxx, [000001A5D3F18100][000001A5D65D9380 49] Android_PowerVR_GM9xxx, [000001A5D5243F00][000001A5D5F0F500 49] Android_PowerVR_GM9xxx_Vulkan, [000001A5D3F1A400][000001A5D5F13680 49] Android_TegraK1, [000001A5D5240700][000001A5D5F17800 49] Android_Unknown_Vulkan, [000001A5D3F1A100][000001A5D5F1B980 49] Lumin, [000001A5D5242F00][000001A5D5F1FB00 49] Lumin_Desktop, [000001A5D3F19B00][000001A5D5F22100 49] HoloLens, 
+[2026.01.11-13.14.21:219][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2026.01.11-13.14.21:219][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2026.01.11-13.14.21:219][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2026.01.11-13.14.21:219][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2026.01.11-13.14.21:219][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2026.01.11-13.14.21:228][  0]LogNetVersion: MyProject 1.0.0, NetCL: 17155196, EngineNetVer: 17, GameNetVer: 0 (Checksum: 3629800737)
+[2026.01.11-13.14.21:435][  0]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap', its maximum texture size has been explicitly set to 512.
+[2026.01.11-13.14.21:464][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2026.01.11-13.14.21:468][  0]LogUObjectArray: 17178 objects as part of root set at end of initial load.
+[2026.01.11-13.14.21:468][  0]LogUObjectAllocator: 4302048 out of 0 bytes used by permanent object pool.
+[2026.01.11-13.14.21:468][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.01.11-13.14.21:693][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: 1FFCCBD94ADBC39437FB9FA17BEFE89D | Instance: 9BB492E8453B268254BD3CB8CC06F83A (PIWO-4356).
+[2026.01.11-13.14.21:726][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2026.01.11-13.14.21:734][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2026.01.11-13.14.21:770][  0]LogPython: Using Python 3.7.7
+[2026.01.11-13.14.22:134][  0]SourceControl: Source control is disabled
+[2026.01.11-13.14.22:134][  0]SourceControl: Source control is disabled
+[2026.01.11-13.14.22:136][  0]SourceControl: Source control is disabled
+[2026.01.11-13.14.22:139][  0]LogUProjectInfo: Found projects:
+[2026.01.11-13.14.22:144][  0]SourceControl: Source control is disabled
+[2026.01.11-13.14.22:160][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.01.11-13.14.22:161][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.01.11-13.14.22:161][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.01.11-13.14.22:167][  0]SourceControl: Source control is disabled
+[2026.01.11-13.14.22:191][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.01.11-13.14.22:204][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.01.11-13.14.22:204][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.01.11-13.14.22:412][  0]LogOpenImageDenoise: OIDN starting up
+[2026.01.11-13.14.22:422][  0]LogCollectionManager: Loaded 0 collections in 0.000389 seconds
+[2026.01.11-13.14.22:438][  0]LogFileCache: Scanning file cache for directory 'D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Saved/Collections/' took 0.00s
+[2026.01.11-13.14.22:438][  0]LogFileCache: Scanning file cache for directory 'D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Content/Developers/Bitte/Collections/' took 0.00s
+[2026.01.11-13.14.22:438][  0]LogFileCache: Scanning file cache for directory 'D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Content/Collections/' took 0.00s
+[2026.01.11-13.14.22:438][  0]LogOcInput: OculusInput pre-init called
+[2026.01.11-13.14.22:574][  0]LogEngine: Initializing Engine...
+[2026.01.11-13.14.22:585][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.01.11-13.14.22:585][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2026.01.11-13.14.22:585][  0]LogMagicLeap: Warning: VR disabled because ZI is not enabled.  To enable, in the editor, Edit -> Project Settings -> Plugins -> Magic Leap Plugin -> Enable Zero Iteration
+[2026.01.11-13.14.22:586][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.01.11-13.14.22:645][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.01.11-13.14.22:653][  0]LogAIModule: Creating AISystem for world Untitled
+[2026.01.11-13.14.22:653][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.01.11-13.14.22:656][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.01.11-13.14.22:656][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.01.11-13.14.22:656][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.01.11-13.14.22:656][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.01.11-13.14.22:656][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.11-13.14.22:656][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.11-13.14.22:656][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.11-13.14.22:656][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.11-13.14.22:656][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.01.11-13.14.22:656][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.01.11-13.14.22:656][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.01.11-13.14.22:656][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.11-13.14.22:657][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.11-13.14.22:657][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.11-13.14.22:657][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.11-13.14.22:657][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2026.01.11-13.14.22:664][  0]LogAudioMixer: Display: 0: FrontLeft
+[2026.01.11-13.14.22:664][  0]LogAudioMixer: Display: 1: FrontRight
+[2026.01.11-13.14.22:678][  0]LogAudioMixer: Display: Using Audio Device Динамики (Realtek(R) Audio)
+[2026.01.11-13.14.22:679][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.11-13.14.22:680][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.11-13.14.22:680][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.11-13.14.22:681][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.01.11-13.14.22:681][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.01.11-13.14.22:681][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.01.11-13.14.22:681][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.01.11-13.14.22:683][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.01.11-13.14.22:683][  0]LogInit: FAudioDevice initialized.
+[2026.01.11-13.14.22:683][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.01.11-13.14.22:683][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2026.01.11-13.14.22:718][  0]LogDerivedDataCache: Saved boot cache 0.04s 94MB C:/Users/Bitte/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2026.01.11-13.14.22:718][  0]LogInit: Texture streaming: Enabled
+[2026.01.11-13.14.22:731][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 4.27.2-18319896+++UE4+Release-4.27
+[2026.01.11-13.14.22:734][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2026.01.11-13.14.22:734][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2026.01.11-13.14.22:735][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2026.01.11-13.14.22:751][  0]LogInit: Transaction tracking system initialized
+[2026.01.11-13.14.22:768][  0]BlueprintLog: New page: Editor Load
+[2026.01.11-13.14.22:825][  0]LocalizationService: Localization service is disabled
+[2026.01.11-13.14.22:843][  0]TimingProfiler: Initialize
+[2026.01.11-13.14.22:843][  0]TimingProfiler: OnSessionChanged
+[2026.01.11-13.14.22:843][  0]LoadingProfiler: Initialize
+[2026.01.11-13.14.22:843][  0]LoadingProfiler: OnSessionChanged
+[2026.01.11-13.14.22:843][  0]NetworkingProfiler: Initialize
+[2026.01.11-13.14.22:843][  0]NetworkingProfiler: OnSessionChanged
+[2026.01.11-13.14.22:843][  0]MemoryProfiler: Initialize
+[2026.01.11-13.14.22:843][  0]MemoryProfiler: OnSessionChanged
+[2026.01.11-13.14.22:893][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.01.11-13.14.22:893][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.01.11-13.14.22:893][  0]LogVSAccessor: Display: Unable to create Visual Studio setup instance: 80040154
+[2026.01.11-13.14.22:936][  0]LogCook: Display: CookSettings for Memory: MemoryMaxUsedVirtual 0MiB, MemoryMaxUsedPhysical 16384MiB, MemoryMinFreeVirtual 0MiB, MemoryMinFreePhysical 1024MiB
+[2026.01.11-13.14.22:936][  0]LogCook: Display: Mobile HDR setting 1
+[2026.01.11-13.14.23:061][  0]LogFileCache: Scanning file cache for directory 'D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Content/' took 0.00s
+[2026.01.11-13.14.23:162][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.01.11-13.14.23:164][  0]SourceControl: Source control is disabled
+[2026.01.11-13.14.23:164][  0]LogUnrealEdMisc: Loading editor; pre map load, took 3.986
+[2026.01.11-13.14.23:166][  0]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/Template_Default.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=3
+[2026.01.11-13.14.23:166][  0]LightingResults: New page: Lighting Build
+[2026.01.11-13.14.23:167][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.14.23:167][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.14.23:167][  0]MapCheck: New page: Map Check
+[2026.01.11-13.14.23:167][  0]LightingResults: New page: Lighting Build
+[2026.01.11-13.14.23:169][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.01.11-13.14.23:171][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.01.11-13.14.23:200][  0]LogTexture: Display: Building textures: DeprecatedTextureEB9CBE3C423008B5E8E130901E171C89 (BGRA8, 128X128)
+[2026.01.11-13.14.23:203][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_1'.
+[2026.01.11-13.14.23:204][  0]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.11-13.14.23:206][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.01.11-13.14.23:209][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.01.11-13.14.23:209][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.01.11-13.14.23:209][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0,075ms to complete.
+[2026.01.11-13.14.23:209][  0]LogFileHelpers: Loading map 'Template_Default' took 0.044
+[2026.01.11-13.14.23:210][  0]LogUnrealEdMisc: Total Editor Startup Time, took 4.032
+[2026.01.11-13.14.23:312][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.14.23:314][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.14.23:317][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.14.23:320][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.14.23:330][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy populated in 0.0078 seconds. Added 3822 classes and 928 folders.
+[2026.01.11-13.14.23:333][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'WidgetCarousel' in 0.0003 seconds. Added 0 classes and 0 folders.
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/FP_FirstPerson.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/FP_FirstPerson.upack)
+[2026.01.11-13.14.23:334][  0]LogPakFile: OnPakFileMounted2Time == 0.000037
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack)
+[2026.01.11-13.14.23:334][  0]LogPakFile: OnPakFileMounted2Time == 0.000021
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PrimaryIndexSize=191
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile FullDirectoryIndexSize=160
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/MobileStarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/MobileStarterContent.upack)
+[2026.01.11-13.14.23:334][  0]LogPakFile: OnPakFileMounted2Time == 0.000017
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:334][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/StarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:334][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/StarterContent.upack)
+[2026.01.11-13.14.23:334][  0]LogPakFile: OnPakFileMounted2Time == 0.000018
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_2DSideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_2DSideScroller.upack)
+[2026.01.11-13.14.23:335][  0]LogPakFile: OnPakFileMounted2Time == 0.000018
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack)
+[2026.01.11-13.14.23:335][  0]LogPakFile: OnPakFileMounted2Time == 0.000016
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Flying.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Flying.upack)
+[2026.01.11-13.14.23:335][  0]LogPakFile: OnPakFileMounted2Time == 0.000017
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:335][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_FlyingBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:335][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_FlyingBP.upack)
+[2026.01.11-13.14.23:335][  0]LogPakFile: OnPakFileMounted2Time == 0.000017
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_HandheldARBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_HandheldARBP.upack)
+[2026.01.11-13.14.23:336][  0]LogPakFile: OnPakFileMounted2Time == 0.000016
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Puzzle.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Puzzle.upack)
+[2026.01.11-13.14.23:336][  0]LogPakFile: OnPakFileMounted2Time == 0.000016
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_PuzzleBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_PuzzleBP.upack)
+[2026.01.11-13.14.23:336][  0]LogPakFile: OnPakFileMounted2Time == 0.000021
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:336][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Rolling.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:336][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Rolling.upack)
+[2026.01.11-13.14.23:336][  0]LogPakFile: OnPakFileMounted2Time == 0.000018
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.01.11-13.14.23:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_RollingBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_RollingBP.upack)
+[2026.01.11-13.14.23:337][  0]LogPakFile: OnPakFileMounted2Time == 0.000021
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2026.01.11-13.14.23:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_SideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_SideScroller.upack)
+[2026.01.11-13.14.23:337][  0]LogPakFile: OnPakFileMounted2Time == 0.000027
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:337][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2026.01.11-13.14.23:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack)
+[2026.01.11-13.14.23:337][  0]LogPakFile: OnPakFileMounted2Time == 0.000025
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_ThirdPerson.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_ThirdPerson.upack)
+[2026.01.11-13.14.23:338][  0]LogPakFile: OnPakFileMounted2Time == 0.000028
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack)
+[2026.01.11-13.14.23:338][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TopDown.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TopDown.upack)
+[2026.01.11-13.14.23:338][  0]LogPakFile: OnPakFileMounted2Time == 0.000026
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:338][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TopDownBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:338][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TopDownBP.upack)
+[2026.01.11-13.14.23:338][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.01.11-13.14.23:339][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TwinStick.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:339][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TwinStick.upack)
+[2026.01.11-13.14.23:339][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2026.01.11-13.14.23:339][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TwinStickBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:339][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_TwinStickBP.upack)
+[2026.01.11-13.14.23:339][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2026.01.11-13.14.23:339][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Vehicle.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:339][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_Vehicle.upack)
+[2026.01.11-13.14.23:339][  0]LogPakFile: OnPakFileMounted2Time == 0.000018
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PrimaryIndexSize=186
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:339][  0]LogPakFile: PakFile FullDirectoryIndexSize=146
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VehicleAdv.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VehicleAdv.upack)
+[2026.01.11-13.14.23:340][  0]LogPakFile: OnPakFileMounted2Time == 0.000016
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack)
+[2026.01.11-13.14.23:340][  0]LogPakFile: OnPakFileMounted2Time == 0.000016
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VehicleBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VehicleBP.upack)
+[2026.01.11-13.14.23:340][  0]LogPakFile: OnPakFileMounted2Time == 0.000023
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2026.01.11-13.14.23:340][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack' (chunk index -1, root 'root:/') mounted
+[2026.01.11-13.14.23:340][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:D:/Epic Games/Unreal Engine/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack)
+[2026.01.11-13.14.23:340][  0]LogPakFile: OnPakFileMounted2Time == 0.000016
+[2026.01.11-13.14.23:354][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'AddContentDialog' in 0.0002 seconds. Added 0 classes and 0 folders.
+[2026.01.11-13.14.23:355][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'SceneOutliner' in 0.0001 seconds. Added 2 classes and 0 folders.
+[2026.01.11-13.14.23:381][  0]LogSlate: Took 0.000148 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.01.11-13.14.23:381][  0]LogSlate: Took 0.000092 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.01.11-13.14.23:383][  0]LogSlate: Took 0.000083 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2026.01.11-13.14.23:429][  0]LogRenderer: Reallocating scene render targets to support 1616x804 Format 10 NumSamples 1 (Frame:1).
+[2026.01.11-13.14.23:478][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0002 seconds. Added 0 classes and 0 folders.
+[2026.01.11-13.14.23:478][  0]LogLoad: (Engine Initialization) Total time: 4.30 seconds
+[2026.01.11-13.14.23:478][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2026.01.11-13.14.23:507][  0]LogAssetRegistry: Asset discovery search completed in 2.5038 seconds
+[2026.01.11-13.14.23:511][  0]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000003 seconds (updated 0 objects)
+[2026.01.11-13.14.23:511][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.01.11-13.14.52:275][454]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Floor)
+[2026.01.11-13.14.54:403][703]Cmd: TRANSACTION UNDO
+[2026.01.11-13.14.54:403][703]LogEditorTransaction: Undo Move Actors
+[2026.01.11-13.14.54:409][703]LogSlate: Took 0.000156 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.01.11-13.14.55:196][751]LogEditorViewport: Clicking on Actor (LMB): PlayerStart (Player Start)
+[2026.01.11-13.15.04:100][607]LogEditorViewport: Clicking on Actor (LMB): BP_Sky_Sphere_C (Sky Sphere)
+[2026.01.11-13.15.14:444][449]LogSlate: Took 0.000135 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2026.01.11-13.15.21:198][245]LogEditorViewport: Clicking on Actor (LMB): BP_Sky_Sphere_C (Sky Sphere)
+[2026.01.11-13.15.24:331][617]LogEditorViewport: Clicking on Actor (LMB): PlayerStart (Player Start)
+[2026.01.11-13.15.33:235][680]LogEditorViewport: Clicking on Actor (LMB): BP_Sky_Sphere_C (Sky Sphere)
+[2026.01.11-13.15.34:428][821]LogEditorViewport: Clicking on Actor (LMB): BP_Sky_Sphere_C (Sky Sphere)
+[2026.01.11-13.15.34:769][861]LogEditorViewport: Clicking on Component (LMB): StaticMeshComponent (SkySphereMesh)
+[2026.01.11-13.15.35:088][894]LogEditorViewport: Clicking on Component (LMB): StaticMeshComponent (SkySphereMesh)
+[2026.01.11-13.15.35:729][970]LogEditorViewport: Clicking on Component (LMB): StaticMeshComponent (SkySphereMesh)
+[2026.01.11-13.15.37:102][124]LogEditorViewport: Clicking on Component (LMB): StaticMeshComponent (SkySphereMesh)
+[2026.01.11-13.15.37:868][215]LogEditorViewport: Clicking on Component (LMB): StaticMeshComponent (SkySphereMesh)
+[2026.01.11-13.15.38:274][263]LogEditorViewport: Clicking on Component (LMB): StaticMeshComponent (SkySphereMesh)
+[2026.01.11-13.15.38:899][337]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Floor)
+[2026.01.11-13.15.43:585][886]LogEditorViewport: Clicking on Actor (LMB): PlayerStart (Player Start)
+[2026.01.11-13.15.47:377][333]LogRenderer: Reallocating scene render targets to support 1616x808 Format 10 NumSamples 1 (Frame:8467).
+[2026.01.11-13.15.47:416][335]LogRenderer: Reallocating scene render targets to support 1616x812 Format 10 NumSamples 1 (Frame:8471).
+[2026.01.11-13.15.47:435][336]LogRenderer: Reallocating scene render targets to support 1616x816 Format 10 NumSamples 1 (Frame:8473).
+[2026.01.11-13.15.47:452][337]LogRenderer: Reallocating scene render targets to support 1616x820 Format 10 NumSamples 1 (Frame:8475).
+[2026.01.11-13.15.47:467][338]LogRenderer: Reallocating scene render targets to support 1616x832 Format 10 NumSamples 1 (Frame:8477).
+[2026.01.11-13.15.47:484][339]LogRenderer: Reallocating scene render targets to support 1616x836 Format 10 NumSamples 1 (Frame:8479).
+[2026.01.11-13.15.47:501][340]LogRenderer: Reallocating scene render targets to support 1616x840 Format 10 NumSamples 1 (Frame:8481).
+[2026.01.11-13.15.47:518][341]LogRenderer: Reallocating scene render targets to support 1616x844 Format 10 NumSamples 1 (Frame:8483).
+[2026.01.11-13.15.47:535][342]LogRenderer: Reallocating scene render targets to support 1616x848 Format 10 NumSamples 1 (Frame:8485).
+[2026.01.11-13.15.47:553][343]LogRenderer: Reallocating scene render targets to support 1616x852 Format 10 NumSamples 1 (Frame:8487).
+[2026.01.11-13.15.47:571][344]LogRenderer: Reallocating scene render targets to support 1616x856 Format 10 NumSamples 1 (Frame:8489).
+[2026.01.11-13.15.47:589][345]LogRenderer: Reallocating scene render targets to support 1616x860 Format 10 NumSamples 1 (Frame:8491).
+[2026.01.11-13.15.47:607][346]LogRenderer: Reallocating scene render targets to support 1616x868 Format 10 NumSamples 1 (Frame:8493).
+[2026.01.11-13.15.47:625][347]LogRenderer: Reallocating scene render targets to support 1616x872 Format 10 NumSamples 1 (Frame:8495).
+[2026.01.11-13.15.47:644][348]LogRenderer: Reallocating scene render targets to support 1616x880 Format 10 NumSamples 1 (Frame:8497).
+[2026.01.11-13.15.47:661][349]LogRenderer: Reallocating scene render targets to support 1616x884 Format 10 NumSamples 1 (Frame:8499).
+[2026.01.11-13.15.47:678][350]LogRenderer: Reallocating scene render targets to support 1616x888 Format 10 NumSamples 1 (Frame:8501).
+[2026.01.11-13.15.47:695][351]LogRenderer: Reallocating scene render targets to support 1616x904 Format 10 NumSamples 1 (Frame:8503).
+[2026.01.11-13.15.47:718][352]LogRenderer: Reallocating scene render targets to support 1616x924 Format 10 NumSamples 1 (Frame:8505).
+[2026.01.11-13.15.47:735][353]LogRenderer: Reallocating scene render targets to support 1616x936 Format 10 NumSamples 1 (Frame:8507).
+[2026.01.11-13.15.47:755][354]LogRenderer: Reallocating scene render targets to support 1616x940 Format 10 NumSamples 1 (Frame:8509).
+[2026.01.11-13.15.47:772][355]LogRenderer: Reallocating scene render targets to support 1616x944 Format 10 NumSamples 1 (Frame:8511).
+[2026.01.11-13.15.47:790][356]LogRenderer: Reallocating scene render targets to support 1616x948 Format 10 NumSamples 1 (Frame:8513).
+[2026.01.11-13.15.47:807][357]LogRenderer: Reallocating scene render targets to support 1616x956 Format 10 NumSamples 1 (Frame:8515).
+[2026.01.11-13.15.47:825][358]LogRenderer: Reallocating scene render targets to support 1616x960 Format 10 NumSamples 1 (Frame:8517).
+[2026.01.11-13.15.47:853][360]LogRenderer: Reallocating scene render targets to support 1616x964 Format 10 NumSamples 1 (Frame:8521).
+[2026.01.11-13.15.47:880][362]LogRenderer: Reallocating scene render targets to support 1616x968 Format 10 NumSamples 1 (Frame:8525).
+[2026.01.11-13.15.47:898][363]LogRenderer: Reallocating scene render targets to support 1616x972 Format 10 NumSamples 1 (Frame:8527).
+[2026.01.11-13.15.47:916][364]LogRenderer: Reallocating scene render targets to support 1616x980 Format 10 NumSamples 1 (Frame:8529).
+[2026.01.11-13.15.47:942][366]LogRenderer: Reallocating scene render targets to support 1616x984 Format 10 NumSamples 1 (Frame:8533).
+[2026.01.11-13.15.47:959][367]LogRenderer: Reallocating scene render targets to support 1616x988 Format 10 NumSamples 1 (Frame:8535).
+[2026.01.11-13.15.47:988][369]LogRenderer: Reallocating scene render targets to support 1616x992 Format 10 NumSamples 1 (Frame:8539).
+[2026.01.11-13.15.48:015][371]LogRenderer: Reallocating scene render targets to support 1616x996 Format 10 NumSamples 1 (Frame:8543).
+[2026.01.11-13.15.48:042][373]LogRenderer: Reallocating scene render targets to support 1616x1000 Format 10 NumSamples 1 (Frame:8547).
+[2026.01.11-13.15.48:058][374]LogRenderer: Reallocating scene render targets to support 1616x1004 Format 10 NumSamples 1 (Frame:8549).
+[2026.01.11-13.15.48:077][375]LogRenderer: Reallocating scene render targets to support 1616x1008 Format 10 NumSamples 1 (Frame:8551).
+[2026.01.11-13.15.48:094][376]LogRenderer: Reallocating scene render targets to support 1616x1012 Format 10 NumSamples 1 (Frame:8553).
+[2026.01.11-13.15.48:113][377]LogRenderer: Reallocating scene render targets to support 1616x1016 Format 10 NumSamples 1 (Frame:8555).
+[2026.01.11-13.15.48:131][378]LogRenderer: Reallocating scene render targets to support 1616x1024 Format 10 NumSamples 1 (Frame:8557).
+[2026.01.11-13.15.48:159][380]LogRenderer: Reallocating scene render targets to support 1616x1028 Format 10 NumSamples 1 (Frame:8561).
+[2026.01.11-13.15.48:200][383]LogRenderer: Reallocating scene render targets to support 1616x1032 Format 10 NumSamples 1 (Frame:8567).
+[2026.01.11-13.15.48:281][390]LogRenderer: Reallocating scene render targets to support 1616x1036 Format 10 NumSamples 1 (Frame:8575).
+[2026.01.11-13.15.52:573][885]LogRenderer: Reallocating scene render targets to support 1624x1036 Format 10 NumSamples 1 (Frame:9092).
+[2026.01.11-13.15.52:599][886]LogRenderer: Reallocating scene render targets to support 1632x1036 Format 10 NumSamples 1 (Frame:9094).
+[2026.01.11-13.15.52:647][886]LogRenderer: Reallocating scene render targets to support 1648x1036 Format 10 NumSamples 1 (Frame:9096).
+[2026.01.11-13.15.52:666][888]LogRenderer: Reallocating scene render targets to support 1664x1036 Format 10 NumSamples 1 (Frame:9098).
+[2026.01.11-13.15.52:686][889]LogRenderer: Reallocating scene render targets to support 1668x1036 Format 10 NumSamples 1 (Frame:9100).
+[2026.01.11-13.15.52:707][890]LogRenderer: Reallocating scene render targets to support 1672x1036 Format 10 NumSamples 1 (Frame:9102).
+[2026.01.11-13.15.52:787][896]LogRenderer: Reallocating scene render targets to support 1676x1036 Format 10 NumSamples 1 (Frame:9108).
+[2026.01.11-13.16.15:457][815]LogActorFactory: Actor Factory created Sphere
+[2026.01.11-13.16.16:806][973]LogActorFactory: Actor Factory created Sphere
+[2026.01.11-13.16.54:059][150]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Temp/Untitled_1.Untitled_1:PersistentLevel.Untitled
+[2026.01.11-13.16.54:179][150]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'BlueprintGraph' in 0.0004 seconds. Added 126 classes and 0 folders.
+[2026.01.11-13.16.54:597][150]LogSlate: Took 0.000145 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.01.11-13.17.10:842][115]LogSlate: Window 'Untitled' being destroyed
+[2026.01.11-13.18.28:001][  2]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Floor)
+[2026.01.11-13.20.27:429][920]LogEditorTransaction: Undo Comment Changed
+[2026.01.11-13.20.28:007][939]LogEditorTransaction: Undo Comment Bubble Visibility
+[2026.01.11-13.23.53:755][ 13]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Sphere)
+[2026.01.11-13.23.56:377][309]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Floor)
+[2026.01.11-13.23.59:829][708]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Sphere)
+[2026.01.11-13.25.31:210][456]LogEditorTransaction: Undo Add Node
+[2026.01.11-13.26.16:086][802]LogTemp: Repeating last play command: Selected Viewport
+[2026.01.11-13.26.16:088][802]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.01.11-13.26.16:088][802]LogPlayLevel: [PlayLevel] Compiling Untitled before play...
+[2026.01.11-13.26.16:108][802]LogUObjectHash: Compacting FUObjectHashTables data took   2.07ms
+[2026.01.11-13.26.16:110][802]LogPlayLevel: PlayLevel: Blueprint regeneration took 21 ms (1 blueprints)
+[2026.01.11-13.26.16:110][802]PIE: New page: PIE session: Untitled_1 (11 янв. 2026 г., 15:26:16)
+[2026.01.11-13.26.16:111][802]LogOnline: OSS: Creating online subsystem instance for: NULL
+[2026.01.11-13.26.16:112][802]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2026.01.11-13.26.16:113][802]LogPlayLevel: Creating play world package: /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.26.16:115][802]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001908s)
+[2026.01.11-13.26.16:116][802]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.11-13.26.16:116][802]LogPlayLevel: PIE: World Init took: (0.001276s)
+[2026.01.11-13.26.16:116][802]LogPlayLevel: PIE: Created PIE world by copying editor world from /Temp/Untitled_1.Untitled_1 to /Temp/UEDPIE_0_Untitled_1.Untitled_1 (0.003302s)
+[2026.01.11-13.26.16:127][802]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.01.11-13.26.16:128][802]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.01.11-13.26.16:128][802]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.11-13.26.16:128][802]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.11-13.26.16:128][802]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.11-13.26.16:128][802]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.11-13.26.16:128][802]LogAudioMixer: Display: Initializing audio mixer.
+[2026.01.11-13.26.16:131][802]LogAudioMixer: Display: 0: FrontLeft
+[2026.01.11-13.26.16:131][802]LogAudioMixer: Display: 1: FrontRight
+[2026.01.11-13.26.16:140][802]LogAudioMixer: Display: Using Audio Device Динамики (Realtek(R) Audio)
+[2026.01.11-13.26.16:141][802]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.11-13.26.16:141][802]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.11-13.26.16:141][802]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.11-13.26.16:141][802]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.01.11-13.26.16:141][802]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.01.11-13.26.16:141][802]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.01.11-13.26.16:142][802]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.01.11-13.26.16:142][802]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.01.11-13.26.16:142][802]LogInit: FAudioDevice initialized.
+[2026.01.11-13.26.16:142][802]LogAudio: Display: Audio Device (ID: 2) registered with world 'Untitled_1'.
+[2026.01.11-13.26.16:152][802]LogLoad: Game class is 'GameModeBase'
+[2026.01.11-13.26.16:152][802]LogWorld: Bringing World /Temp/UEDPIE_0_Untitled_1.Untitled_1 up for play (max tick rate 0) at 2026.01.11-14.26.16
+[2026.01.11-13.26.16:153][802]LogWorld: Bringing up level for play took: 0.000455
+[2026.01.11-13.26.16:153][802]LogOnline: OSS: Creating online subsystem instance for: :Context_4
+[2026.01.11-13.26.16:157][802]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'MovieSceneCapture' in 0.0003 seconds. Added 20 classes and 0 folders.
+[2026.01.11-13.26.16:157][802]PIE: Server logged in
+[2026.01.11-13.26.16:158][802]PIE: Play in editor total start time 0,07 seconds.
+[2026.01.11-13.26.23:588][669]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.26.23:588][669]LogWorld: BeginTearingDown for /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.26.23:588][669]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.26.23:588][669]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.26.23:598][669]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.11-13.26.23:608][669]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.26.23:625][669]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.26.23:626][669]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.26.23:627][669]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.26.23:644][669]LogUObjectHash: Compacting FUObjectHashTables data took   2.27ms
+[2026.01.11-13.26.23:678][670]LogPlayLevel: Display: Destroying online subsystem :Context_4
+[2026.01.11-13.28.17:227][482]LogTemp: Repeating last play command: Selected Viewport
+[2026.01.11-13.28.17:230][482]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.01.11-13.28.17:232][482]LogPlayLevel: [PlayLevel] Compiling Untitled before play...
+[2026.01.11-13.28.17:260][482]LogUObjectHash: Compacting FUObjectHashTables data took   2.00ms
+[2026.01.11-13.28.17:261][482]LogPlayLevel: PlayLevel: Blueprint regeneration took 30 ms (1 blueprints)
+[2026.01.11-13.28.17:261][482]PIE: New page: PIE session: Untitled_1 (11 янв. 2026 г., 15:28:17)
+[2026.01.11-13.28.17:262][482]LogPlayLevel: Creating play world package: /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.28.17:263][482]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001378s)
+[2026.01.11-13.28.17:264][482]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.11-13.28.17:264][482]LogPlayLevel: PIE: World Init took: (0.000701s)
+[2026.01.11-13.28.17:264][482]LogPlayLevel: PIE: Created PIE world by copying editor world from /Temp/Untitled_1.Untitled_1 to /Temp/UEDPIE_0_Untitled_1.Untitled_1 (0.002138s)
+[2026.01.11-13.28.17:278][482]LogUObjectHash: Compacting FUObjectHashTables data took   1.67ms
+[2026.01.11-13.28.17:278][482]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.01.11-13.28.17:278][482]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.11-13.28.17:278][482]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.11-13.28.17:278][482]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.11-13.28.17:278][482]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.11-13.28.17:278][482]LogAudioMixer: Display: Initializing audio mixer.
+[2026.01.11-13.28.17:281][482]LogAudioMixer: Display: 0: FrontLeft
+[2026.01.11-13.28.17:281][482]LogAudioMixer: Display: 1: FrontRight
+[2026.01.11-13.28.17:292][482]LogAudioMixer: Display: Using Audio Device Динамики (Realtek(R) Audio)
+[2026.01.11-13.28.17:292][482]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.11-13.28.17:292][482]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.11-13.28.17:292][482]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.11-13.28.17:292][482]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.01.11-13.28.17:292][482]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.01.11-13.28.17:292][482]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.01.11-13.28.17:293][482]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.01.11-13.28.17:293][482]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.01.11-13.28.17:293][482]LogInit: FAudioDevice initialized.
+[2026.01.11-13.28.17:293][482]LogAudio: Display: Audio Device (ID: 3) registered with world 'Untitled_1'.
+[2026.01.11-13.28.17:347][482]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.28.17:347][482]LogLoad: Game class is 'GameModeBase'
+[2026.01.11-13.28.17:348][482]LogWorld: Bringing World /Temp/UEDPIE_0_Untitled_1.Untitled_1 up for play (max tick rate 0) at 2026.01.11-14.28.17
+[2026.01.11-13.28.17:348][482]LogWorld: Bringing up level for play took: 0.000416
+[2026.01.11-13.28.17:348][482]LogOnline: OSS: Creating online subsystem instance for: :Context_5
+[2026.01.11-13.28.17:350][482]PIE: Server logged in
+[2026.01.11-13.28.17:350][482]PIE: Play in editor total start time 0,121 seconds.
+[2026.01.11-13.28.22:561][ 94]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.28.22:561][ 94]LogWorld: BeginTearingDown for /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.28.22:561][ 94]LogSlate: Window 'MyProject Preview [NetMode: Standalone]  (64-bit/Windows) ' being destroyed
+[2026.01.11-13.28.22:565][ 94]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.28.22:565][ 94]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.28.22:575][ 94]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.11-13.28.22:585][ 94]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.28.22:598][ 94]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.28.22:599][ 94]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.28.22:602][ 94]LogUObjectHash: Compacting FUObjectHashTables data took   1.71ms
+[2026.01.11-13.28.22:636][ 98]LogPlayLevel: Display: Destroying online subsystem :Context_5
+[2026.01.11-13.44.50:447][ 77]LogTemp: Repeating last play command: Selected Viewport
+[2026.01.11-13.44.50:450][ 77]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.01.11-13.44.50:450][ 77]LogPlayLevel: [PlayLevel] Compiling Untitled before play...
+[2026.01.11-13.44.50:477][ 77]LogUObjectHash: Compacting FUObjectHashTables data took   2.30ms
+[2026.01.11-13.44.50:479][ 77]LogPlayLevel: PlayLevel: Blueprint regeneration took 29 ms (1 blueprints)
+[2026.01.11-13.44.50:479][ 77]PIE: New page: PIE session: Untitled_1 (11 янв. 2026 г., 15:44:50)
+[2026.01.11-13.44.50:480][ 77]LogPlayLevel: Creating play world package: /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.44.50:482][ 77]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001818s)
+[2026.01.11-13.44.50:482][ 77]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.11-13.44.50:482][ 77]LogPlayLevel: PIE: World Init took: (0.000737s)
+[2026.01.11-13.44.50:482][ 77]LogPlayLevel: PIE: Created PIE world by copying editor world from /Temp/Untitled_1.Untitled_1 to /Temp/UEDPIE_0_Untitled_1.Untitled_1 (0.002636s)
+[2026.01.11-13.44.50:497][ 77]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2026.01.11-13.44.50:499][ 77]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.01.11-13.44.50:499][ 77]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.11-13.44.50:499][ 77]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.11-13.44.50:499][ 77]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.11-13.44.50:499][ 77]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.11-13.44.50:499][ 77]LogAudioMixer: Display: Initializing audio mixer.
+[2026.01.11-13.44.50:502][ 77]LogAudioMixer: Display: 0: FrontLeft
+[2026.01.11-13.44.50:502][ 77]LogAudioMixer: Display: 1: FrontRight
+[2026.01.11-13.44.50:512][ 77]LogAudioMixer: Display: Using Audio Device Динамики (Realtek(R) Audio)
+[2026.01.11-13.44.50:512][ 77]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.11-13.44.50:512][ 77]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.11-13.44.50:512][ 77]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.11-13.44.50:512][ 77]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.01.11-13.44.50:512][ 77]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.01.11-13.44.50:512][ 77]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.01.11-13.44.50:513][ 77]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.01.11-13.44.50:513][ 77]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.01.11-13.44.50:513][ 77]LogInit: FAudioDevice initialized.
+[2026.01.11-13.44.50:513][ 77]LogAudio: Display: Audio Device (ID: 4) registered with world 'Untitled_1'.
+[2026.01.11-13.44.50:558][ 77]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.44.50:558][ 77]LogLoad: Game class is 'GameModeBase'
+[2026.01.11-13.44.50:559][ 77]LogWorld: Bringing World /Temp/UEDPIE_0_Untitled_1.Untitled_1 up for play (max tick rate 0) at 2026.01.11-14.44.50
+[2026.01.11-13.44.50:559][ 77]LogWorld: Bringing up level for play took: 0.000516
+[2026.01.11-13.44.50:559][ 77]LogOnline: OSS: Creating online subsystem instance for: :Context_6
+[2026.01.11-13.44.50:562][ 77]PIE: Server logged in
+[2026.01.11-13.44.50:562][ 77]PIE: Play in editor total start time 0,112 seconds.
+[2026.01.11-13.44.55:950][718]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.44.55:950][718]LogWorld: BeginTearingDown for /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.44.55:950][718]LogSlate: Window 'MyProject Preview [NetMode: Standalone]  (64-bit/Windows) ' being destroyed
+[2026.01.11-13.44.55:955][718]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.44.55:955][718]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.44.55:962][718]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.11-13.44.55:973][718]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.44.55:987][718]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.44.55:987][718]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.44.55:991][718]LogUObjectHash: Compacting FUObjectHashTables data took   1.81ms
+[2026.01.11-13.44.56:024][722]LogPlayLevel: Display: Destroying online subsystem :Context_6
+[2026.01.11-13.45.01:757][399]LogTemp: Repeating last play command: Selected Viewport
+[2026.01.11-13.45.01:759][399]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.01.11-13.45.01:760][399]LogPlayLevel: [PlayLevel] Compiling Untitled before play...
+[2026.01.11-13.45.01:785][399]LogUObjectHash: Compacting FUObjectHashTables data took   1.76ms
+[2026.01.11-13.45.01:786][399]LogPlayLevel: PlayLevel: Blueprint regeneration took 25 ms (1 blueprints)
+[2026.01.11-13.45.01:786][399]PIE: New page: PIE session: Untitled_1 (11 янв. 2026 г., 15:45:01)
+[2026.01.11-13.45.01:786][399]LogPlayLevel: Creating play world package: /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.45.01:787][399]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001592s)
+[2026.01.11-13.45.01:787][399]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.11-13.45.01:787][399]LogPlayLevel: PIE: World Init took: (0.000670s)
+[2026.01.11-13.45.01:787][399]LogPlayLevel: PIE: Created PIE world by copying editor world from /Temp/Untitled_1.Untitled_1 to /Temp/UEDPIE_0_Untitled_1.Untitled_1 (0.002324s)
+[2026.01.11-13.45.01:802][399]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
+[2026.01.11-13.45.01:802][399]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.01.11-13.45.01:802][399]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.11-13.45.01:802][399]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.11-13.45.01:802][399]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.11-13.45.01:802][399]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.11-13.45.01:802][399]LogAudioMixer: Display: Initializing audio mixer.
+[2026.01.11-13.45.01:805][399]LogAudioMixer: Display: 0: FrontLeft
+[2026.01.11-13.45.01:805][399]LogAudioMixer: Display: 1: FrontRight
+[2026.01.11-13.45.01:816][399]LogAudioMixer: Display: Using Audio Device Динамики (Realtek(R) Audio)
+[2026.01.11-13.45.01:816][399]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.11-13.45.01:816][399]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.11-13.45.01:816][399]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.11-13.45.01:817][399]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.01.11-13.45.01:817][399]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.01.11-13.45.01:817][399]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.01.11-13.45.01:818][399]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.01.11-13.45.01:818][399]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.01.11-13.45.01:818][399]LogInit: FAudioDevice initialized.
+[2026.01.11-13.45.01:818][399]LogAudio: Display: Audio Device (ID: 5) registered with world 'Untitled_1'.
+[2026.01.11-13.45.01:857][399]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.45.01:858][399]LogLoad: Game class is 'GameModeBase'
+[2026.01.11-13.45.01:858][399]LogWorld: Bringing World /Temp/UEDPIE_0_Untitled_1.Untitled_1 up for play (max tick rate 0) at 2026.01.11-14.45.01
+[2026.01.11-13.45.01:858][399]LogWorld: Bringing up level for play took: 0.000475
+[2026.01.11-13.45.01:859][399]LogOnline: OSS: Creating online subsystem instance for: :Context_7
+[2026.01.11-13.45.01:861][399]PIE: Server logged in
+[2026.01.11-13.45.01:861][399]PIE: Play in editor total start time 0,102 seconds.
+[2026.01.11-13.45.09:880][354]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.45.09:880][354]LogWorld: BeginTearingDown for /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.45.09:881][354]LogSlate: Window 'MyProject Preview [NetMode: Standalone]  (64-bit/Windows) ' being destroyed
+[2026.01.11-13.45.09:885][354]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.45.09:886][354]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.45.09:893][354]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.11-13.45.09:904][354]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.45.09:919][354]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.45.09:920][354]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.45.09:924][354]LogUObjectHash: Compacting FUObjectHashTables data took   1.72ms
+[2026.01.11-13.45.09:950][357]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2026.01.11-13.46.55:154][378]LogTemp: Repeating last play command: Selected Viewport
+[2026.01.11-13.46.55:156][378]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.01.11-13.46.55:157][378]LogPlayLevel: [PlayLevel] Compiling Untitled before play...
+[2026.01.11-13.46.55:182][378]LogUObjectHash: Compacting FUObjectHashTables data took   1.81ms
+[2026.01.11-13.46.55:184][378]LogPlayLevel: PlayLevel: Blueprint regeneration took 27 ms (1 blueprints)
+[2026.01.11-13.46.55:184][378]PIE: New page: PIE session: Untitled_1 (11 янв. 2026 г., 15:46:55)
+[2026.01.11-13.46.55:184][378]LogPlayLevel: Creating play world package: /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.46.55:186][378]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001740s)
+[2026.01.11-13.46.55:186][378]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.11-13.46.55:187][378]LogPlayLevel: PIE: World Init took: (0.000822s)
+[2026.01.11-13.46.55:187][378]LogPlayLevel: PIE: Created PIE world by copying editor world from /Temp/Untitled_1.Untitled_1 to /Temp/UEDPIE_0_Untitled_1.Untitled_1 (0.002631s)
+[2026.01.11-13.46.55:200][378]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2026.01.11-13.46.55:200][378]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.01.11-13.46.55:200][378]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.11-13.46.55:200][378]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.11-13.46.55:200][378]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.11-13.46.55:200][378]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.11-13.46.55:200][378]LogAudioMixer: Display: Initializing audio mixer.
+[2026.01.11-13.46.55:202][378]LogAudioMixer: Display: 0: FrontLeft
+[2026.01.11-13.46.55:202][378]LogAudioMixer: Display: 1: FrontRight
+[2026.01.11-13.46.55:214][378]LogAudioMixer: Display: Using Audio Device Динамики (Realtek(R) Audio)
+[2026.01.11-13.46.55:214][378]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.11-13.46.55:214][378]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.11-13.46.55:214][378]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.11-13.46.55:214][378]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.01.11-13.46.55:214][378]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.01.11-13.46.55:214][378]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.01.11-13.46.55:215][378]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.01.11-13.46.55:215][378]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.01.11-13.46.55:215][378]LogInit: FAudioDevice initialized.
+[2026.01.11-13.46.55:215][378]LogAudio: Display: Audio Device (ID: 6) registered with world 'Untitled_1'.
+[2026.01.11-13.46.55:238][378]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.46.55:238][378]LogLoad: Game class is 'GameModeBase'
+[2026.01.11-13.46.55:239][378]LogWorld: Bringing World /Temp/UEDPIE_0_Untitled_1.Untitled_1 up for play (max tick rate 0) at 2026.01.11-14.46.55
+[2026.01.11-13.46.55:239][378]LogWorld: Bringing up level for play took: 0.000457
+[2026.01.11-13.46.55:239][378]LogOnline: OSS: Creating online subsystem instance for: :Context_8
+[2026.01.11-13.46.55:242][378]PIE: Server logged in
+[2026.01.11-13.46.55:242][378]PIE: Play in editor total start time 0,086 seconds.
+[2026.01.11-13.47.03:982][419]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.47.03:982][419]LogWorld: BeginTearingDown for /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.47.03:983][419]LogSlate: Window 'MyProject Preview [NetMode: Standalone]  (64-bit/Windows) ' being destroyed
+[2026.01.11-13.47.03:988][419]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.47.03:988][419]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.47.03:996][419]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.11-13.47.04:006][419]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.47.04:021][419]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.47.04:021][419]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.47.04:025][419]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2026.01.11-13.47.04:046][421]LogPlayLevel: Display: Destroying online subsystem :Context_8
+[2026.01.11-13.48.24:313][ 65]LogTemp: Repeating last play command: Selected Viewport
+[2026.01.11-13.48.24:315][ 65]BlueprintLog: New page: Pre-Play auto-recompile
+[2026.01.11-13.48.24:316][ 65]LogPlayLevel: [PlayLevel] Compiling Untitled before play...
+[2026.01.11-13.48.24:346][ 65]LogUObjectHash: Compacting FUObjectHashTables data took   2.37ms
+[2026.01.11-13.48.24:346][ 65]LogPlayLevel: PlayLevel: Blueprint regeneration took 30 ms (1 blueprints)
+[2026.01.11-13.48.24:346][ 65]PIE: New page: PIE session: Untitled_1 (11 янв. 2026 г., 15:48:24)
+[2026.01.11-13.48.24:346][ 65]LogPlayLevel: Creating play world package: /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.48.24:348][ 65]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001502s)
+[2026.01.11-13.48.24:349][ 65]LogAIModule: Creating AISystem for world Untitled_1
+[2026.01.11-13.48.24:349][ 65]LogPlayLevel: PIE: World Init took: (0.000983s)
+[2026.01.11-13.48.24:349][ 65]LogPlayLevel: PIE: Created PIE world by copying editor world from /Temp/Untitled_1.Untitled_1 to /Temp/UEDPIE_0_Untitled_1.Untitled_1 (0.002569s)
+[2026.01.11-13.48.24:362][ 65]LogUObjectHash: Compacting FUObjectHashTables data took   1.38ms
+[2026.01.11-13.48.24:363][ 65]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.01.11-13.48.24:363][ 65]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.01.11-13.48.24:363][ 65]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.01.11-13.48.24:363][ 65]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.01.11-13.48.24:363][ 65]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.01.11-13.48.24:363][ 65]LogAudioMixer: Display: Initializing audio mixer.
+[2026.01.11-13.48.24:365][ 65]LogAudioMixer: Display: 0: FrontLeft
+[2026.01.11-13.48.24:365][ 65]LogAudioMixer: Display: 1: FrontRight
+[2026.01.11-13.48.24:376][ 65]LogAudioMixer: Display: Using Audio Device Динамики (Realtek(R) Audio)
+[2026.01.11-13.48.24:377][ 65]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.01.11-13.48.24:377][ 65]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.01.11-13.48.24:377][ 65]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.01.11-13.48.24:377][ 65]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.01.11-13.48.24:377][ 65]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2026.01.11-13.48.24:377][ 65]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2026.01.11-13.48.24:378][ 65]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.01.11-13.48.24:378][ 65]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2026.01.11-13.48.24:378][ 65]LogInit: FAudioDevice initialized.
+[2026.01.11-13.48.24:378][ 65]LogAudio: Display: Audio Device (ID: 7) registered with world 'Untitled_1'.
+[2026.01.11-13.48.24:430][ 65]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.48.24:430][ 65]LogLoad: Game class is 'GameModeBase'
+[2026.01.11-13.48.24:431][ 65]LogWorld: Bringing World /Temp/UEDPIE_0_Untitled_1.Untitled_1 up for play (max tick rate 0) at 2026.01.11-14.48.24
+[2026.01.11-13.48.24:431][ 65]LogWorld: Bringing up level for play took: 0.000454
+[2026.01.11-13.48.24:431][ 65]LogOnline: OSS: Creating online subsystem instance for: :Context_9
+[2026.01.11-13.48.24:434][ 65]PIE: Server logged in
+[2026.01.11-13.48.24:434][ 65]PIE: Play in editor total start time 0,119 seconds.
+[2026.01.11-13.48.36:494][506]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.01.11-13.48.36:494][506]LogWorld: BeginTearingDown for /Temp/UEDPIE_0_Untitled_1
+[2026.01.11-13.48.36:494][506]LogSlate: Window 'MyProject Preview [NetMode: Standalone]  (64-bit/Windows) ' being destroyed
+[2026.01.11-13.48.36:500][506]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.48.36:500][506]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.48.36:506][506]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.01.11-13.48.36:519][506]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.48.36:531][506]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.48.36:533][506]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.48.36:537][506]LogUObjectHash: Compacting FUObjectHashTables data took   1.66ms
+[2026.01.11-13.48.36:572][510]LogPlayLevel: Display: Destroying online subsystem :Context_9
+[2026.01.11-13.53.24:014][200]LogSlate: Window 'Save Level As' being destroyed
+[2026.01.11-13.53.28:412][582]LogUObjectHash: Compacting FUObjectHashTables data took   2.00ms
+[2026.01.11-13.53.35:165][582]LogSlate: Window 'Save Content' being destroyed
+[2026.01.11-13.53.44:209][582]LogSlate: Window 'Save Level As' being destroyed
+[2026.01.11-13.53.44:216][582]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maze_01" FILE="../../../../Unreal Projects/MyProject/Content/Maze_01.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.01.11-13.53.44:231][582]LogUObjectHash: Compacting FUObjectHashTables data took   0.78ms
+[2026.01.11-13.53.44:239][582]LogSavePackage: Moving '../../../../Unreal Projects/MyProject/Saved/Maze_0168565D184A1F60A68A85C0A23BCEEE0F.tmp' to '../../../../Unreal Projects/MyProject/Content/Maze_01.umap'
+[2026.01.11-13.53.44:241][582]LogFileHelpers: Saving map 'Maze_01' took 0.027
+[2026.01.11-13.53.44:250][582]AssetCheck: New page: Asset Save: Maze_01
+[2026.01.11-13.53.44:250][582]LogContentValidation: Display: Validating World /Game/Maze_01.Maze_01
+[2026.01.11-13.53.55:955][814]LogUObjectHash: Compacting FUObjectHashTables data took   2.78ms
+[2026.01.11-13.53.59:892][814]LogSlate: Window 'Save Content' being destroyed
+[2026.01.11-13.54.02:646][ 93]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maze_01" FILE="../../../../Unreal Projects/MyProject/Content/Maze_01.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.01.11-13.54.02:685][ 93]LogUObjectHash: Compacting FUObjectHashTables data took   1.74ms
+[2026.01.11-13.54.02:693][ 93]LogSavePackage: Moving '../../../../Unreal Projects/MyProject/Saved/Maze_0147965BAF411DA16BC8D233B50EEB676C.tmp' to '../../../../Unreal Projects/MyProject/Content/Maze_01.umap'
+[2026.01.11-13.54.02:693][ 93]LogFileHelpers: Saving map 'Maze_01' took 0.047
+[2026.01.11-13.54.02:704][ 93]AssetCheck: New page: Asset Save: Maze_01
+[2026.01.11-13.54.02:704][ 93]LogContentValidation: Display: Validating World /Game/Maze_01.Maze_01
+[2026.01.11-13.54.05:348][398]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.01.11-13.54.08:779][398]LogSlate: Window 'Save Content' being destroyed
+[2026.01.11-13.54.08:815][398]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Maze_01_BuiltData" FILE="../../../../Unreal Projects/MyProject/Content/Maze_01_BuiltData.uasset" SILENT=true
+[2026.01.11-13.54.08:824][398]LogSavePackage: Moving '../../../../Unreal Projects/MyProject/Saved/Maze_01_BuiltDataE707B1CB4C66840EE780B7927BD26C65.tmp' to '../../../../Unreal Projects/MyProject/Content/Maze_01_BuiltData.uasset'
+[2026.01.11-13.54.08:860][398]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.54.08:860][398]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.01.11-13.54.08:907][398]LogSlate: Window 'MyProject - Unreal Editor' being destroyed
+[2026.01.11-13.54.08:908][398]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2026.01.11-13.54.09:019][398]AssetCheck: New page: Asset Save: Maze_01_BuiltData
+[2026.01.11-13.54.09:019][398]LogContentValidation: Display: Validating MapBuildDataRegistry /Game/Maze_01_BuiltData.Maze_01_BuiltData
+[2026.01.11-13.54.09:020][399]Cmd: QUIT_EDITOR
+[2026.01.11-13.54.09:020][399]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.01.11-13.54.09:021][399]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.01.11-13.54.09:209][399]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.01.11-13.54.09:210][399]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.01.11-13.54.09:210][399]LogAudio: Display: Audio Device unregistered from world 'Maze_01'.
+[2026.01.11-13.54.09:210][399]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.54.09:210][399]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2026.01.11-13.54.09:212][399]LogAudio: Display: Audio Device Manager Shutdown
+[2026.01.11-13.54.09:217][399]LogExit: Preparing to exit.
+[2026.01.11-13.54.09:251][399]LogUObjectHash: Compacting FUObjectHashTables data took   1.63ms
+[2026.01.11-13.54.10:050][399]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.54.10:052][399]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.54.10:057][399]LogDirectoryWatcher: Display: A directory notification failed, and we were unable to create a new request. GetLastError code [6] Handle [FFFFFFFFFFFFFFFF], Path [D:/Epic Games/Unreal Engine/Unreal Projects/MyProject/Content/] 
+[2026.01.11-13.54.10:085][399]LogWorld: UWorld::CleanupWorld for None, bSessionEnded=true, bCleanupResources=true
+[2026.01.11-13.54.10:085][399]LogExit: Editor shut down
+[2026.01.11-13.54.10:085][399]LogExit: Transaction tracking system shut down
+[2026.01.11-13.54.10:086][399]LogDemo: Cleaned up 0 splitscreen connections with owner deletion
+[2026.01.11-13.54.10:276][399]LogExit: Object subsystem successfully closed.
+[2026.01.11-13.54.10:293][399]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.01.11-13.54.10:293][399]LogShaderCompilers: Display: Total job queries 0, among them cache hits 0 (0.00%)
+[2026.01.11-13.54.10:293][399]LogShaderCompilers: Display: Tracking 0 distinct input hashes that result in 0 distinct outputs (0.00%)
+[2026.01.11-13.54.10:293][399]LogShaderCompilers: Display: RAM used: 0.00 MB (0.00 GB) of 3276.80 MB (3.20 GB) budget. Usage: 0.00%
+[2026.01.11-13.54.10:293][399]LogShaderCompilers: Display: ================================================
+[2026.01.11-13.54.10:305][399]LogShaderCompilers: Display: Shaders left to compile 0
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module HierarchicalLODUtilities (878)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MovieSceneCapture (876)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module Voice (874)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module BlueprintGraph (872)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module HierarchicalLODOutliner (870)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module SceneOutliner (868)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module AddContentDialog (866)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module WidgetCarousel (865)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module EditorWidgets (862)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module StatsViewer (860)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module PIEPreviewDeviceProfileSelector (858)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module SequenceRecorderSections (856)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module AutomationWorker (854)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module SteamVREditor (852)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module OculusMR (850)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module PlanarCut (848)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module CharacterAI (846)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module CameraShakePreviewer (844)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module TakeRecorderSources (842)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module TakeRecorder (841)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module TakeTrackRecorders (838)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module TakesCore (836)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module OpenXRInput (834)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module GooglePADEditor (832)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module AudioCaptureEditor (830)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module TemplateSequenceEditor (828)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module LevelSequenceEditor (826)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MatineeToLevelSequence (824)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module ActorSequenceEditor (822)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module WmfMediaFactory (820)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module WmfMediaEditor (818)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module WebMMediaFactory (816)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module WebMMediaEditor (814)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module WebMMedia (812)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MediaPlayerEditor (810)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MediaCompositingEditor (808)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module SequenceRecorder (807)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module OpenExrWrapper (804)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module ImgMediaFactory (802)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module ImgMediaEditor (800)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module AvfMediaFactory (798)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module AvfMediaEditor (796)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module AndroidMediaFactory (794)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module AndroidMediaEditor (792)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MagicLeapMediaCodecFactory (790)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MagicLeapMediaFactory (788)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MagicLeapMediaEditor (786)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module TextureAlignMode (784)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module BspMode (782)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module GeometryMode (780)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module SmartSnapping (778)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module SessionServices (776)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MeshPaint (774)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module VirtualTexturingEditor (772)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module FoliageEdit (770)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module LandscapeEditor (768)
+[2026.01.11-13.54.10:313][399]LogModuleManager: Shutting down and abandoning module MeshPaintMode (766)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module SceneDepthPickerMode (764)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module ActorPickerMode (762)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module PlacementMode (760)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module ViewportSnapping (758)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module ViewportInteraction (756)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module ClothPainter (754)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module SkeletalMeshEditor (753)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module LogVisualizer (750)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module IntroTutorials (748)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module GameProjectGeneration (747)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module LuminPlatformEditor (744)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module IOSPlatformEditor (742)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module AndroidPlatformEditor (740)
+[2026.01.11-13.54.10:314][399]LogModuleManager: Shutting down and abandoning module AndroidDeviceDetection (739)
+[2026.01.11-13.54.12:087][399]LogModuleManager: Shutting down and abandoning module WindowsPlatformEditor (736)
+[2026.01.11-13.54.12:087][399]LogModuleManager: Shutting down and abandoning module LuminRuntimeSettings (734)
+[2026.01.11-13.54.12:087][399]LogModuleManager: Shutting down and abandoning module IOSRuntimeSettings (732)
+[2026.01.11-13.54.12:087][399]LogModuleManager: Shutting down and abandoning module AndroidRuntimeSettings (730)
+[2026.01.11-13.54.12:087][399]LogModuleManager: Shutting down and abandoning module TraceInsights (728)
+[2026.01.11-13.54.12:088][399]MemoryProfiler: Shutdown
+[2026.01.11-13.54.12:088][399]NetworkingProfiler: Shutdown
+[2026.01.11-13.54.12:088][399]LoadingProfiler: Shutdown
+[2026.01.11-13.54.12:088][399]TimingProfiler: Shutdown
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module TraceServices (727)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module EditorInteractiveToolsFramework (724)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module TimeManagementEditor (722)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module InputBindingEditor (720)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module MergeActors (718)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module LocalizationDashboard (716)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module LocalizationService (715)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module HardwareTargeting (712)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module DeviceProfileEditor (710)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module UndoHistory (708)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module XmlParser (706)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module Blutility (704)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module ProjectSettingsViewer (702)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module ProjectTargetPlatformEditor (701)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module EditorSettingsViewer (698)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module InternationalizationSettings (697)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module SettingsEditor (694)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module ProjectLauncher (692)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module SessionFrontend (690)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module ProfilerClient (688)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module DeviceManager (686)
+[2026.01.11-13.54.12:088][399]LogModuleManager: Shutting down and abandoning module TargetDeviceServices (685)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module AutomationController (682)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module AutomationWindow (680)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module Layers (678)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module ComponentVisualizers (676)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module DetailCustomizations (674)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module PackagesDialog (672)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module AnimationBlueprintEditor (670)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module Persona (668)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module AdvancedPreviewScene (667)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module AnimGraph (665)
+[2026.01.11-13.54.12:121][399]LogModuleManager: Shutting down and abandoning module Kismet (662)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module KismetWidgets (661)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module GraphEditor (658)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module StructViewer (656)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module ClassViewer (654)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module Toolbox (652)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module ModuleUI (650)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module OutputLog (648)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module GammaUI (646)
+[2026.01.11-13.54.12:130][399]LogModuleManager: Shutting down and abandoning module Documentation (644)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module LiveCoding (642)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module LevelSequence (640)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module MovieSceneTracks (638)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module MovieScene (636)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module StreamingPauseRendering (634)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module LauncherPlatform (632)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module AnalyticsET (630)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module PortalServices (628)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module PortalRpc (626)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module MessagingRpc (624)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module AudioMixerXAudio2 (622)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module AudioMixerCore (621)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module AIModule (618)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module GameplayDebugger (617)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module AITestSuite (615)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module NavigationSystem (613)
+[2026.01.11-13.54.12:131][399]LogModuleManager: Shutting down and abandoning module ImageWriteQueue (610)
+[2026.01.11-13.54.12:135][399]LogModuleManager: Shutting down and abandoning module ProfilerService (608)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module TaskGraph (606)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module AudioSynesthesiaEditor (604)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module OculusEditor (602)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module OculusInput (600)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module ContentBrowserFileDataSource (598)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module ContentBrowserClassDataSource (596)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module ContentBrowserAssetDataSource (594)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module CollectionManager (593)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module ChaosNiagara (590)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module OpenImageDenoise (588)
+[2026.01.11-13.54.12:344][399]LogOpenImageDenoise: OIDN shutting down
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module MotoSynthEditor (586)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module MotoSynth (584)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module MeshConversion (582)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module DynamicMesh (580)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryAlgorithms (578)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometricObjects (576)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCollectionTracks (574)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCollectionSequencer (573)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCollectionEditor (570)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCacheTracks (568)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCacheStreamer (566)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCacheSequencer (564)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module ChaosClothEditor (562)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module FractureEditor (560)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module ChaosSolverEditor (558)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module AutomationUtilsEditor (556)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module AutomationUtils (554)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module BackChannel (552)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module AlembicImporter (550)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module AlembicLibrary (549)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCache (548)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module GeometryCacheEd (547)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module LiveLinkSequencer (542)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module LiveLinkMovieScene (540)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module LiveLinkGraphNode (538)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module LiveLinkEditor (536)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module LiveLinkComponents (534)
+[2026.01.11-13.54.12:344][399]LogModuleManager: Shutting down and abandoning module LiveLink (532)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module TakeSequencer (530)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module TakeMovieScene (528)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module ScreenshotTools (526)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module SynthesisEditor (524)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module Synthesis (522)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponentEditor (520)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponent (518)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module OpenXREditor (516)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MobilePatchingUtils (514)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module GooglePAD (512)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module EditableMesh (510)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module FieldSystemEngine (509)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module CustomMeshComponent (506)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module CableComponent (504)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module ArchVisCharacter (502)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AudioCapture (500)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AudioCaptureRtAudio (499)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AssetTags (496)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AppleImageUtilsBlueprintSupport (494)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AppleImageUtils (492)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AndroidPermission (490)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module ActorLayerUtilitiesEditor (488)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module ActorLayerUtilities (486)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module TemplateSequence (484)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MediaCompositing (482)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module ImgMedia (480)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MagicLeapSharedWorld (478)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PlasticSourceControl (476)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MagicLeapLightEstimation (474)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module UObjectPlugin (472)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module VisualStudioSourceCodeAccess (470)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module NiagaraEditorWidgets (468)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MagicLeapHelperVulkan (466)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MagicLeapHelperOpenGL (464)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MagicLeapAudio (462)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module SubversionSourceControl (460)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module RiderSourceCodeAccess (458)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module VisualStudioCodeSourceCodeAccess (456)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PluginUtils (454)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PerforceSourceControl (452)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module GitSourceControl (450)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module SourceControl (449)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module CLionSourceCodeAccess (446)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AnimationSharingEd (444)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module VariantManagerContentEditor (442)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module DatasmithContentEditor (440)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module SpeedTreeImporter (438)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PluginBrowser (436)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MaterialAnalyzer (434)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MobileLauncherProfileWizard (432)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module CurveEditorTools (430)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module CryptoKeysOpenSSL (428)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module CryptoKeys (426)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module OodleNetworkHandlerComponent (424)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeEditor (422)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PaperTiledImporter (420)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PaperSpriteSheetImporter (418)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module Paper2DEditor (416)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MeshPaintingToolset (414)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module MeshPaintEditorMode (412)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PythonScriptPlugin (410)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module GameplayCameras (408)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PhysXVehiclesEditor (406)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module SignificanceManager (402)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module SoundFields (400)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module RuntimePhysXCooking (398)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module PropertyAccessEditor (396)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module LocationServicesBPLibrary (394)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AudioSynesthesia (392)
+[2026.01.11-13.54.12:516][399]LogModuleManager: Shutting down and abandoning module AudioSynesthesiaCore (390)
+[2026.01.11-13.54.12:517][399]LogModuleManager: Shutting down and abandoning module TcpMessaging (388)
+[2026.01.11-13.54.12:618][399]LogModuleManager: Shutting down and abandoning module ActorSequence (386)
+[2026.01.11-13.54.12:618][399]LogModuleManager: Shutting down and abandoning module UdpMessaging (384)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module ImgMediaEngine (382)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapARPin (380)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module NiagaraAnimNotifies (378)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module Niagara (376)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module SignalProcessing (375)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module NiagaraEditor (373)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module NiagaraCore (370)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapHandMeshing (368)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapSecureStorage (366)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapPrivileges (364)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapPlanes (362)
+[2026.01.11-13.54.12:718][399]LogMagicLeapPlanes: Planes tracker already destroyed.
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapImageTracker (360)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapIdentity (358)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapHandTracking (356)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapEyeTracker (354)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapController (352)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapARPinImpl (350)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module MagicLeapAR (348)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module PropertyAccessNode (346)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module AnimationSharing (344)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module GameplayTagsEditor (342)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module FacialAnimationEditor (340)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module FacialAnimation (338)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module DataValidation (336)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module AssetManagerEditor (334)
+[2026.01.11-13.54.12:718][399]LogModuleManager: Shutting down and abandoning module LevelEditor (333)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module PixelInspectorModule (332)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module CommonMenuExtensions (330)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module MainFrame (328)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module HotReload (327)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module ToolMenus (323)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module ContentBrowser (321)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module ContentBrowserData (320)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module TreeMap (317)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeRuntime (314)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module EnvironmentQueryEditor (312)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module Paper2D (310)
+[2026.01.11-13.54.12:719][399]LogModuleManager: Shutting down and abandoning module WindowsMoviePlayer (308)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module WebMMoviePlayer (306)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module NetworkReplayStreaming (304)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module PacketHandler (302)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module ClothingSystemEditor (300)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module ClothingSystemRuntimeNv (298)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module MediaAssets (296)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module Overlay (294)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module OverlayEditor (293)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module VREditor (290)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module StringTableEditor (288)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module GameplayTasksEditor (286)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module BehaviorTreeEditor (284)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module FunctionalTesting (282)
+[2026.01.11-13.54.12:720][399]LogModuleManager: Shutting down and abandoning module CollisionAnalyzer (280)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module WorkspaceMenuStructure (279)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module UMG (276)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module UMGEditor (275)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module MessageLog (273)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module SlateReflector (268)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module Slate (266)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module SlateCore (264)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module LandscapeEditorUtilities (262)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module UnrealEd (260)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module MRMesh (258)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module SourceCodeAccess (256)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module HeadMountedDisplay (254)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module XAudio2 (252)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module Networking (250)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module Core (248)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module MaterialEditor (246)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module MovieSceneTools (244)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module CurveEditor (243)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module Sequencer (241)
+[2026.01.11-13.54.12:721][399]LogModuleManager: Shutting down and abandoning module EditorStyle (240)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module KismetCompiler (236)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module MeshBuilder (234)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module MeshUtilities (232)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module MeshMergeUtilities (231)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module MeshReductionInterface (230)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module MeshBoneReduction (229)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module SkeletalMeshReduction (227)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module ProxyLODMeshReduction (225)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module QuadricMeshReduction (223)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module MaterialBaking (219)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module NullInstallBundleManager (214)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module DerivedDataCache (212)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TargetPlatform (210)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module VulkanShaderFormat (209)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module ShaderFormatVectorVM (207)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module ShaderFormatOpenGL (205)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module ShaderFormatD3D (203)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module MetalShaderFormat (201)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TextureFormatOodle (199)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TextureFormatUncompressed (197)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TextureFormatPVR (195)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TextureFormatETC2 (193)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TextureFormatDXT (191)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TextureFormatIntelISPCTexComp (189)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TextureFormatASTC (187)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module ImageWrapper (186)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module AudioFormatOpus (183)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module AudioFormatOgg (181)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module AudioFormatADPCM (179)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module WindowsServerTargetPlatform (177)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module WindowsClientTargetPlatform (175)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module WindowsTargetPlatform (173)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module WindowsNoEditorTargetPlatform (171)
+[2026.01.11-13.54.12:722][399]LogModuleManager: Shutting down and abandoning module TVOSTargetPlatform (169)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module MacServerTargetPlatform (167)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module MacClientTargetPlatform (165)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module MacTargetPlatform (163)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module MacNoEditorTargetPlatform (161)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LuminTargetPlatform (159)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LinuxAArch64ServerTargetPlatform (157)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LinuxAArch64ClientTargetPlatform (155)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LinuxAArch64NoEditorTargetPlatform (153)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LinuxServerTargetPlatform (151)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LinuxClientTargetPlatform (149)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LinuxNoEditorTargetPlatform (147)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module LinuxTargetPlatform (145)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module Messaging (143)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module IOSTargetPlatform (141)
+[2026.01.11-13.54.12:723][399]LogModuleManager: Shutting down and abandoning module AndroidTargetPlatform (139)
+[2026.01.11-13.54.12:726][399]LogModuleManager: Shutting down and abandoning module AllDesktopTargetPlatform (137)
+[2026.01.11-13.54.12:726][399]LogModuleManager: Shutting down and abandoning module D3D11RHI (134)
+[2026.01.11-13.54.12:726][399]LogModuleManager: Shutting down and abandoning module InputCore (132)
+[2026.01.11-13.54.12:726][399]LogModuleManager: Shutting down and abandoning module Settings (130)
+[2026.01.11-13.54.12:726][399]LogModuleManager: Shutting down and abandoning module DirectoryWatcher (128)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module PhysXCooking (126)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module Chaos (124)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module WindowsPlatformFeatures (122)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module GameplayMediaEncoder (121)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module AVEncoder (120)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module SteamVRInputDevice (116)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module SteamVRInput (114)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module SteamVR (112)
+[2026.01.11-13.54.12:727][399]LogHMD: Freeing OpenVRDLLHandle.
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module OculusHMD (110)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module ChaosCloth (108)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module OpenXRAR (106)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module AugmentedReality (105)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module OpenXRHandTracking (102)
+[2026.01.11-13.54.12:727][399]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module OpenXRHMD (101)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module OpenXREyeTracker (98)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module ExampleDeviceProfileSelector (96)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module ChunkDownloader (94)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module LauncherChunkInstaller (92)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module OnlineBlueprintSupport (90)
+[2026.01.11-13.54.12:727][399]LogModuleManager: Shutting down and abandoning module OnlineSubsystem (86)
+[2026.01.11-13.54.12:728][399]LogModuleManager: Shutting down and abandoning module XMPP (81)
+[2026.01.11-13.54.12:728][399]LogModuleManager: Shutting down and abandoning module WebSockets (80)
+[2026.01.11-13.54.12:731][399]LogModuleManager: Shutting down and abandoning module HTTP (77)
+[2026.01.11-13.54.12:731][399]LogHttp: Display: Http module shutting down, but needs to wait on 1 outstanding Http requests:
+[2026.01.11-13.54.12:731][399]LogHttp: Display: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BF4DAE4EA-49C9-B177-379A-24BE31EF13A3%7D&AppID=UEEditor.Rocket.Release&AppVersion=4.27.2-18319896%2B%2B%2BUE4%2BRelease-4.27&UserID=b22f05d94b1a60b976d8e39500c7e41e%7Cd410384f8b824b0998568960a17c3009%7Cbb9e7fd1-ad0c-4f1f-9d82-73e5f0696b77&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[1] status=Processing
+[2026.01.11-13.54.12:731][399]LogHttp: Display: cleaning up 1 outstanding Http requests.
+[2026.01.11-13.54.12:740][399]LogModuleManager: Shutting down and abandoning module SSL (76)
+[2026.01.11-13.54.12:741][399]LogModuleManager: Shutting down and abandoning module WmfMedia (72)
+[2026.01.11-13.54.12:742][399]LogModuleManager: Shutting down and abandoning module Media (71)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module MediaInfo (70)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module ExrReaderGpu (66)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module MLSDK (64)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module PixWinPlugin (62)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module NiagaraVertexFactories (60)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module NiagaraShader (58)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module MagicLeap (56)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module VariantManagerContent (54)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module DatasmithContent (52)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module AISupportModule (50)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module DesktopPlatform (48)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module PlatformCryptoOpenSSL (46)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module PlatformCryptoTypes (44)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module PlatformCrypto (42)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module PythonScriptPluginPreload (40)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module OodleDataCompressionFormat (38)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module XGEController (36)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module AnimationModifiers (34)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module AudioEditor (32)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module PropertyEditor (31)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module TextureCompressor (28)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module RenderCore (26)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module Landscape (24)
+[2026.01.11-13.54.12:743][399]LogModuleManager: Shutting down and abandoning module SlateRHIRenderer (22)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module AnimGraphRuntime (20)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module Renderer (18)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module Engine (16)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module CoreUObject (14)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module NetworkFile (12)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module CookedIterativeFile (10)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module StreamingFile (8)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module SandboxFile (6)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module PakFile (4)
+[2026.01.11-13.54.12:744][399]LogModuleManager: Shutting down and abandoning module RSA (3)
+[2026.01.11-13.54.12:744][399]LogContentStreaming: Display: There are 1 unreleased StreamingManagers
+[2026.01.11-13.54.12:763][399]LogD3D11RHI: Shutdown
+[2026.01.11-13.54.12:763][399]LogD3D11RHI: CleanupD3DDevice
+[2026.01.11-13.54.12:765][399]LogExit: Exiting.
+[2026.01.11-13.54.12:776][399]Log file closed, 01/11/26 14:54:12
